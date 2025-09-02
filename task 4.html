@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Karnataka - A Tourist Guide</title>
+    <link rel="stylesheet" href="task 4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Karnataka Tourism</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#places">Places</a></li>
+                <li><a href="#favorites">Favorites</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>One State, Many Worlds</h1>
+                <p>Discover the diverse landscapes, rich history, and vibrant culture of Karnataka.</p>
+            </div>
+        </section>
+
+        <section id="places" class="main-content">
+            <h2>All Tourist Attractions</h2>
+            <div class="controls">
+                <div class="filter-controls">
+                    <label for="category-filter">Filter by Type:</label>
+                    <select id="category-filter">
+                        <option value="all">All</option>
+                        <option value="historical">Historical</option>
+                        <option value="hill-station">Hill Station</option>
+                        <option value="beach">Beach</option>
+                        <option value="wildlife">Wildlife</option>
+                    </select>
+                </div>
+                <div class="sort-controls">
+                    <label for="sort-by">Sort by:</label>
+                    <select id="sort-by">
+                        <option value="none">None</option>
+                        <option value="alphabetical">Name (A-Z)</option>
+                        <option value="rating">Rating</option>
+                    </select>
+                </div>
+            </div>
+            <div id="place-grid" class="place-grid">
+                </div>
+        </section>
+        
+        <section id="favorites" class="main-content">
+            <h2>My Favorite Places</h2>
+            <p class="favorites-info">Click the "Add to Favorites" button on any place to save it here.</p>
+            <ul id="favorites-list" class="favorites-list">
+                </ul>
+        </section>
+
+        <section id="contact" class="main-content">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Karnataka Tourism Guide</p>
+    </footer>
+
+    <script src="task 4.js"></script>
+</body>
+</html>
